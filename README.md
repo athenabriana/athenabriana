@@ -3,7 +3,7 @@ You can find me at <me@athenabriana.com> and [Linkedin](https://www.linkedin.com
 
 ### Projects & Experiments
 
-- **[shipshape](https://github.com/athenabriana/shipshape)** — A Claude Code plugin built for parallel building, from agents orchestration, deep research, spec-driven and a other useful skills.
+- **[shipshape](https://github.com/athenabriana/shipshape)** — A Claude Code plugin built for shipping a lot of code.
 - **[magia-api](https://github.com/athenabriana/magia-api)** — An opinated plug-n-play magical codegen built for REST and Graphql.
 
 ### Other stuff
